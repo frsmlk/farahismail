@@ -198,7 +198,7 @@ function BookCover({ title }: { title: string }) {
 }
 
 const currentReads: string[][] = [
-  ['Book', 'You Glow in the Dark', 'Liliana Colanzi', 'Current read'],
+  ['Book', 'Art and Beauty in the Middle Ages', 'Umberto Eco', 'Current read'],
 ];
 
 const lentBooks = [
@@ -219,7 +219,7 @@ const availableBooks = [
   ['Book', 'Townscape Revisited: Unraveling the Character of the Historic Townscape in Malaysia', 'Shuhana Shamsuddin', 'Available'],
   ['Book', 'The Spirit of Cities', 'Daniel A. Bell & Avner de-Shalit', 'Available'],
   ['Book', 'Design in Conservative Times', 'Joannette van der Veer', 'Available'],
-  ['Book', 'Art and Beauty in the Middle Ages', 'Umberto Eco', 'Available'],
+  ['Book', 'You Glow in the Dark', 'Liliana Colanzi', 'Available'],
   ['Magazine', 'Penang Monthly: September Issue', 'Penang Institute', 'Available'],
   ['Magazine', 'Noia Magazine Issue 4: Absurd Rituals', 'Noia Magazine', 'Available'],
   ['Zine', 'Nyampah', 'Emte', 'Available'],
