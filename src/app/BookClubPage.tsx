@@ -491,7 +491,7 @@ export default async function BookClubPage({ searchParams }: BookClubPageProps) 
         @keyframes bcPulse { from { scale: 0.88; } to { scale: 1.08; } }
         @media (prefers-reduced-motion: reduce) { .bcButterflies, .bcCursorButterfly { display: none; } .bcButterfly { animation: none; } }
         @media (pointer: coarse) { .bcCursorButterfly { display: none; } }
-        .bcSite { --bc-paper: #ffffff; --bc-accent: #000000; background: #ffffff; }
+        .bcSite { --bc-paper: #bea6ce; --bc-accent: #000000; background: #bea6ce; }
         .bcSite > header, .bcSite > section, .bcSite > footer, .bcHostingNote { position: relative; z-index: 2; }
         .bcTopTabs { position: fixed; top: 0; right: 18px; z-index: 10; display: flex; align-items: flex-end; gap: 0; padding-top: 5px; }
         .bcTopTabs::before { content: ''; position: fixed; top: 35px; left: 0; right: 0; border-top: 1.5px solid rgba(0, 0, 0, 0.62); pointer-events: none; }
@@ -706,27 +706,27 @@ export default async function BookClubPage({ searchParams }: BookClubPageProps) 
 .bcSection,.bcSection *{color:#000000;}
 @media(hover:hover){.bcListItem:hover,.bcListItem:hover *{color:#ff69b4!important;}}
 .bcListItem:focus-within,.bcListItem:focus-within *{color:#ff69b4!important;}
-.bcLibraryCard .bcBorrowForm,.bcAboutCard .bcBorrowForm{background:#ffffff;}
-.bcAboutCardHeader{background:#ffffff;}
-.bcLibraryCard .bcCardHeader{background:#ffffff;}
+.bcLibraryCard .bcBorrowForm,.bcAboutCard .bcBorrowForm{background:#bea6ce;}
+.bcAboutCardHeader{background:#bea6ce;}
+.bcLibraryCard .bcCardHeader{background:#bea6ce;}
 #borrow-card .bcCardRow input,
-#borrow-card .bcCardRow input:focus{background:#ffffff;}
+#borrow-card .bcCardRow input:focus{background:#bea6ce;}
 #borrow-card input:-webkit-autofill,
 #borrow-card input:-webkit-autofill:hover,
 #borrow-card input:-webkit-autofill:focus{
-  -webkit-box-shadow:0 0 0 1000px #ffffff inset!important;
-  box-shadow:0 0 0 1000px #ffffff inset!important;
+  -webkit-box-shadow:0 0 0 1000px #bea6ce inset!important;
+  box-shadow:0 0 0 1000px #bea6ce inset!important;
   -webkit-text-fill-color:#000000!important;
   caret-color:#000000;
 }
 #borrow-card input:autofill{
-  box-shadow:0 0 0 1000px #ffffff inset!important;
+  box-shadow:0 0 0 1000px #bea6ce inset!important;
   color:#000000!important;
 }
 
-.bcLibraryCard.bcReturnCard .bcBorrowForm{background:#ffffff;color:#000000;}
+.bcLibraryCard.bcReturnCard .bcBorrowForm{background:#bea6ce;color:#000000;}
 .bcReturnCard .bcBorrowForm *{color:#000000;}
-#return-card .bcCardHeader{background:#ffffff;}
+#return-card .bcCardHeader{background:#bea6ce;}
 #return-card .bcCardHeader p,#return-card .bcCardClose{color:#000000!important;}
 `}</style>
 
