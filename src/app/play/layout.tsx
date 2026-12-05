@@ -4,7 +4,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#6f651e',
+  themeColor: '#bbbb91',
 };
 
 export default function PlayLayout({ children }: { children: React.ReactNode }) {
