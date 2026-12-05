@@ -685,7 +685,7 @@ export default async function BookClubPage({ searchParams }: BookClubPageProps) 
 
 @media(min-width:1100px){.bcCoverWall{top:4vh;height:92vh;padding-top:0;padding-bottom:0;gap:12px}.bcCoverSquare img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}}
 
-.worldBookHome {position:fixed;top:10px;left:5vw;z-index:10;color:#431519;font:18.24px/1.15 Helvetica,"Helvetica Neue",Arial,sans-serif;}
+.worldBookHome {position:fixed;top:10px;left:5vw;z-index:10;color:#000000;font:18.24px/1.15 Helvetica,"Helvetica Neue",Arial,sans-serif;}
 
 .bcHero h1,.worldAbout h1,.previewPage h1,.playTop h1 {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif!important;font-size:clamp(55.44px,10.56vw,126.72px)!important;font-weight:700!important;line-height:.85!important;letter-spacing:-.05em!important;transform:none!important;}
 .worldBookHome,.worldPlayHome,.worldPageHome {position:absolute!important;top:10px!important;left:5vw!important;z-index:10;padding:0!important;margin:0!important;font:400 18.24px/1.15 Helvetica,"Helvetica Neue",Arial,sans-serif!important;text-decoration:none!important;}
@@ -701,7 +701,7 @@ export default async function BookClubPage({ searchParams }: BookClubPageProps) 
 
 .bcIntroText {font-weight:400;font-size:28.8px;}
 
-.bcSite,.bcSite *{color:#431519;}
+.bcSite,.bcSite *{color:#000000;}
 #current *{color:#000000;}
 .bcSection,.bcSection *{color:#000000;}
 @media(hover:hover){.bcListItem:hover,.bcListItem:hover *{color:#8fadc5!important;}}
@@ -716,12 +716,12 @@ export default async function BookClubPage({ searchParams }: BookClubPageProps) 
 #borrow-card input:-webkit-autofill:focus{
   -webkit-box-shadow:0 0 0 1000px #bea6ce inset!important;
   box-shadow:0 0 0 1000px #bea6ce inset!important;
-  -webkit-text-fill-color:#431519!important;
-  caret-color:#431519;
+  -webkit-text-fill-color:#000000!important;
+  caret-color:#000000;
 }
 #borrow-card input:autofill{
   box-shadow:0 0 0 1000px #bea6ce inset!important;
-  color:#431519!important;
+  color:#000000!important;
 }
 
 .bcLibraryCard.bcReturnCard .bcBorrowForm{background:#431519;color:#bea6ce;}

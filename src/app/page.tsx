@@ -66,9 +66,9 @@ body {background:#bbbb91;color:#000;}
 .worldAbout p,.worldAbout p a {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:36px;line-height:1.15;letter-spacing:0;text-decoration:none;}
 @media(max-width:600px){.worldAbout p,.worldAbout p a {font-size:36px;}}
 
-body{background:#bbbb91;color:#431519;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#431519;}
-.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#431519;}
+body{background:#bbbb91;color:#000000;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#000000;}
+.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#000000;}
 `}</style>
   </main>;
 }

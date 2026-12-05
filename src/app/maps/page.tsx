@@ -69,7 +69,7 @@ body {background:#bbbb91;color:#000;}
 
 .bcHero h1,.worldAbout h1,.worldAbout h1 a,.previewPage h1 {font-weight:400!important;}
 
-body{background:#bbbb91;color:#431519;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#431519;}
-.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#431519;}
+body{background:#bbbb91;color:#000000;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#000000;}
+.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#000000;}
 `}</style></main></section>}
