@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 
 type Point = { x: number; y: number };
 const columns = 24, rows = 18, cell = 28;
-const accent = '#571531', raspberry = '#c43132', mustard = '#f0e7d8', paper = '#f7f5ef';
+const accent = '#571531', raspberry = '#c43132', mustard = '#6f651e', paper = '#f7f5ef';
 
 export default function PlayPage() {
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -165,7 +165,7 @@ export default function PlayPage() {
       <p role="status">{scoreMessage}</p>
     </aside></div>
     <style>{`
-html,body {background:#f0e7d8;}
+html,body {background:#6f651e;}
 .worldPlayHome{padding:10px 5vw;font:18.24px/1.15 Helvetica,"Helvetica Neue",Arial,sans-serif;font-weight:400;}
 .worldPlayHome a{font-weight:400;}
 
@@ -217,8 +217,8 @@ html,body {background:#f0e7d8;}
 .playSite {padding-top:41px;}
 
 .playTitle {font-weight:400!important;}
-.playScore {color:#f0e7d8;}
-.playSite {background:#f0e7d8;color:${accent};padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
+.playScore {color:#6f651e;}
+.playSite {background:#6f651e;color:${accent};padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
 .playTitle {margin:0 0 20px;}
 .playLayout {padding:0 0 40px;}
 .playTop {justify-content:flex-end;}
