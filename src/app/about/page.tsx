@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 export const metadata: Metadata = { title: 'About Farah Ismail', alternates: {canonical:'/about'} };
-export default function AboutPage(){return <main className="worldAbout"><Link className="worldPageHome" href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#431519" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link><h1><Link href="/">About</Link></h1><div><p>Welcome to farahismail.com</p><p>Farah Ismail is an architectural designer with curations across urban spaces, <a href="https://instagram.com/aaakl.co" target="_blank" rel="noopener noreferrer"><span className="aboutUnderline">architecture and interiors</span></a> and occasionally, <a href="https://instagram.com/mejamakan.my" target="_blank" rel="noopener noreferrer"><span className="aboutUnderline">food</span></a>.</p><p>While you&apos;re here, borrow some <Link href="/bookindex"><span className="aboutUnderline">books</span></Link>, play a classic <Link href="/play"><span className="aboutUnderline">game</span></Link>, discover <a href="https://instagram.com/kontekstkl" target="_blank" rel="noopener noreferrer"><span className="aboutUnderline">early explorations</span></a> or head over to <Link href="/maps"><span className="aboutUnderline">Maps</span></Link> to see notes on Kuala Lumpur.</p></div><style>{`body{margin:0}*{box-sizing:border-box}.view[hidden]{display:none!important}
+export default function AboutPage(){return <main className="worldAbout"><Link className="worldPageHome" href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#000000" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link><h1><Link href="/">About</Link></h1><div><p>Welcome to farahismail.com</p><p>Farah Ismail is an architectural designer with curations across urban spaces, <a href="https://instagram.com/aaakl.co" target="_blank" rel="noopener noreferrer"><span className="aboutUnderline">architecture and interiors</span></a> and occasionally, <a href="https://instagram.com/mejamakan.my" target="_blank" rel="noopener noreferrer"><span className="aboutUnderline">food</span></a>.</p><p>While you&apos;re here, borrow some <Link href="/bookindex"><span className="aboutUnderline">books</span></Link>, play a classic <Link href="/play"><span className="aboutUnderline">game</span></Link>, discover <a href="https://instagram.com/kontekstkl" target="_blank" rel="noopener noreferrer"><span className="aboutUnderline">early explorations</span></a> or head over to <Link href="/maps"><span className="aboutUnderline">Maps</span></Link> to see notes on Kuala Lumpur.</p></div><style>{`body{margin:0}*{box-sizing:border-box}.view[hidden]{display:none!important}
       .worldLanding {box-sizing:border-box;min-height:100svh;background:#100756;color:#cdc2ed;padding:clamp(28px,4.6vw,88px);font-family:Helvetica,Arial,sans-serif;display:flex;flex-direction:column;}
       .worldLanding nav {display:flex;flex-direction:column;align-items:flex-start;padding-top:clamp(40px,8vw,154px);}
       .worldLanding nav a {font-size:clamp(64px,8.3vw,160px);line-height:.86;letter-spacing:-.055em;font-weight:400;text-decoration:none;color:inherit;}
@@ -17,8 +17,8 @@ export default function AboutPage(){return <main className="worldAbout"><Link cl
 @media(max-width:600px){.worldAbout{display:block;padding-top:4.8vh;}.worldAbout h1{margin-bottom:44px;}.worldAbout p{font-size:20px;line-height:1.15;}}
  .previewPage{min-height:100svh;background:#100756;color:#cdc2ed;padding:12vh 5vw;font-family:Helvetica,Arial,sans-serif}.previewPage a{color:inherit}.previewPage h1{font-size:clamp(64px,8vw,160px);font-weight:400;letter-spacing:-.055em;margin:40px 0 20px}.previewPage p{font-size:24px}.previewFrame{display:block;border:0;width:100%;height:80vh}.frameHeader{padding:15px 5vw;background:#100756;color:#cdc2ed;font-family:Arial}.frameHeader a{color:inherit}
 /* Shared Book Index palette and typography. */
-body {background:#bbbb91;color:#000;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader {background:#bbbb91;color:#000;font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
+body {background:#ffffff;color:#000;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader {background:#ffffff;color:#000;font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
 .worldLanding *, .worldAbout *, .previewPage *, .frameHeader * {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
 .worldLanding nav a,.worldLanding nav .worldMood,.worldAbout h1,.previewPage h1 {color:#2b1c45;font-weight:700;font-size:clamp(55.44px,10.56vw,126.72px);line-height:.85;letter-spacing:-.05em;}
 .worldLanding footer,.worldAbout p,.previewPage p,.frameHeader {font-size:18.24px;line-height:1.15;letter-spacing:0;}
@@ -27,21 +27,21 @@ body {background:#bbbb91;color:#000;}
 .worldLanding footer p a {font-weight:700;}
 @media(max-width:600px){.worldLanding nav a,.worldAbout h1,.previewPage h1 {font-size:clamp(55.44px,10.56vw,126.72px);}.worldAbout p,.worldLanding footer {font-size:18.24px;line-height:1.15;}}
 
-.worldLanding {background:#2b1c45;color:#bbbb91;}
-.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a {color:#bbbb91;}
+.worldLanding {background:#2b1c45;color:#ffffff;}
+.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a {color:#ffffff;}
 .worldLanding footer p,.worldLanding footer p a {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;font-size:18.24px;line-height:1.15;letter-spacing:0;}
 
-.worldLanding {background:#2b1c45;color:#bbbb91;}
+.worldLanding {background:#2b1c45;color:#ffffff;}
 .worldLanding,.worldLanding * {font-weight:400!important;}
-.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a {color:#bbbb91;}
+.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a {color:#ffffff;}
 
 #bookindex {height:100svh;position:relative;}
 #bookindex > .frameHeader {position:absolute;top:0;left:0;z-index:10;background:transparent;padding:10px 5vw;}
 #bookindex > .previewFrame {height:100svh;}
 
 #play {min-height:100svh;background:#2b1c45;}
-#play > .frameHeader {background:#2b1c45;color:#bbbb91;padding:10px 5vw;}
-#play > .frameHeader a {color:#bbbb91;}
+#play > .frameHeader {background:#2b1c45;color:#ffffff;padding:10px 5vw;}
+#play > .frameHeader a {color:#ffffff;}
 #play > .previewFrame {height:calc(100svh - 41px);background:#2b1c45;}
 #maps .previewPage {min-height:100svh;padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
 #maps .previewPage h1 {margin-top:40px;}
@@ -56,8 +56,8 @@ body {background:#bbbb91;color:#000;}
 .worldAbout a {text-decoration:none;}
 @media(max-width:600px){.worldAbout p {font-size:72.96px;}.worldAbout h1 {margin-bottom:40px;}}
 
-.worldAbout {background:#291d43;color:#bbbb91;}
-.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a {color:#bbbb91;}
+.worldAbout {background:#291d43;color:#ffffff;}
+.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a {color:#ffffff;}
 .worldAbout p,.worldAbout p a {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:28.8px;line-height:1.15;letter-spacing:0;text-decoration:none;}
 @media(max-width:600px){.worldAbout p,.worldAbout p a {font-size:28.8px;}}
 
@@ -72,7 +72,7 @@ body {background:#bbbb91;color:#000;}
 
 .aboutUnderline {text-decoration:underline;text-underline-offset:.1em;text-decoration-thickness:1px;}
 
-body{background:#bbbb91;color:#000000;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#000000;}
+body{background:#ffffff;color:#000000;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#ffffff;color:#000000;}
 .worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#000000;}
 `}</style></main>}

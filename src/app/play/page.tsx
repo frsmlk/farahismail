@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 
 type Point = { x: number; y: number };
 const columns = 24, rows = 18, cell = 28;
-const accent = '#431519', raspberry = '#431519', olive = '#bbbb91', lilac = '#bea6ce', paper = '#8fadc5';
+const accent = '#000000', raspberry = '#ff69b4', olive = '#ffffff', lilac = '#ff69b4', paper = '#ffffff';
 
 export default function PlayPage() {
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -145,7 +145,7 @@ export default function PlayPage() {
 
   return <div className={`playSite ${(status === 'Game over' || status === 'You win') ? 'playFinished' : status === 'Paused' ? 'playPaused' : status === 'Playing' ? 'playActive' : ''}`}>
 
-    <div className="worldPlayHome"><Link href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#431519" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link></div>
+    <div className="worldPlayHome"><Link href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#000000" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link></div>
     <h1 className="playTitle">Play</h1>
     <p className="playInstructions"><span className="desktopInstructions">Arrow keys or swipe to move</span><span className="phoneInstructions">Swipe on the screen to move</span></p>
     <div className="playLayout"><div className="playGame"><main>
@@ -165,7 +165,7 @@ export default function PlayPage() {
       <p role="status">{scoreMessage}</p>
     </aside></div>
     <style>{`
-html,body {background:#bbbb91;}
+html,body {background:#ffffff;}
 .worldPlayHome{padding:10px 5vw;font:18.24px/1.15 Helvetica,"Helvetica Neue",Arial,sans-serif;font-weight:400;}
 .worldPlayHome a{font-weight:400;}
 
@@ -193,7 +193,7 @@ html,body {background:#bbbb91;}
       .playSite canvas { width:100%; height:auto; display:block; border:0; touch-action:none; }
       .playSite footer { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-top:24px; font-size:14px; }
       .playSite footer div { display:flex; gap:24px; align-items:center; }
-      .playSite .playPause {background:#431519;color:#bbbb91!important;padding:12px 18px;border-radius:4px;}
+      .playSite .playPause {background:#ff69b4;color:#000000!important;padding:12px 18px;border-radius:4px;}
       .playSite button { font:inherit; border:0; background:none; color:inherit; cursor:pointer; padding:8px 0; }
       .playSite button:focus-visible,.playSite a:focus-visible,.playSite canvas:focus-visible { outline:2px solid ${accent};outline-offset:4px; }
       .playFinished canvas,.playPaused canvas {touch-action:pan-y;}
@@ -217,8 +217,8 @@ html,body {background:#bbbb91;}
 .playSite {padding-top:41px;}
 
 .playTitle {font-weight:400!important;}
-.playScore {color:#bbbb91;}
-.playSite {background:#bbbb91;color:${accent};padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
+.playScore {color:#ffffff;}
+.playSite {background:#ffffff;color:${accent};padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
 .playTitle {margin:0 0 20px;}
 .playLayout {padding:0 0 40px;}
 .playTop {justify-content:flex-end;}
