@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 
 type Point = { x: number; y: number };
 const columns = 24, rows = 18, cell = 28;
-const accent = '#571531', raspberry = '#c43132', mustard = '#6f651e', paper = '#f7f5ef';
+const accent = '#571531', raspberry = '#c43132', olive = '#6f651e', lilac = '#b194b9', paper = '#f7f5ef';
 
 export default function PlayPage() {
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -70,11 +70,11 @@ export default function PlayPage() {
     stripeContext.fillRect(0, 11, 28, 3);
     const snakePattern = ctx.createPattern(stripeTile, 'repeat');
     const draw = () => {
-      ctx.fillStyle = paper;
+      ctx.fillStyle = olive;
       ctx.fillRect(0, 0, columns * cell, rows * cell);
       ctx.fillStyle = snakePattern || raspberry;
       snake.forEach(p => ctx.fillRect(p.x * cell, p.y * cell, cell, cell));
-      ctx.fillStyle = mustard;
+      ctx.fillStyle = lilac;
       ctx.beginPath(); ctx.arc(food.x * cell + cell / 2, food.y * cell + cell / 2, 12, 0, Math.PI * 2); ctx.fill();
     };
     const reset = () => {
@@ -186,7 +186,7 @@ html,body {background:#6f651e;}
       .scoreForm button {text-align:left;} .scoreForm button:disabled {opacity:.6;}
       .playHighScores input:focus-visible,.playHighScores button:focus-visible {outline:2px solid ${paper};outline-offset:4px;}
       .playGame {width:min(720px,65vw);flex-shrink:0;}
-      .playSite main { width:100%; margin:0; padding:24px; background:#ffcbcf; color:${accent}; }
+      .playSite main { width:100%; margin:0; padding:24px; background:${lilac}; color:${accent}; }
       .playTop { display:flex; justify-content:space-between; align-items:end; margin-bottom:8px; }
       .playTitle,.playScore { font-size:64px; letter-spacing:-.05em; margin:0; line-height:1; color:${accent}; }
       .playInstructions { font-size:14px; line-height:1.15; margin:0 0 25px; }
