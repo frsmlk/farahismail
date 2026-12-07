@@ -1,6 +1,6 @@
 import Link from 'next/link';
 export const metadata = {title:'Maps',alternates:{canonical:'/maps'}};
-export default function MapsPage(){return <section id="maps"><main className="previewPage"><Link className="worldPageHome" href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#bea6ce" stroke="#bea6ce" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link><h1>Maps</h1><p>Coming soon.</p><style>{`body{margin:0}*{box-sizing:border-box}.view[hidden]{display:none!important}
+export default function MapsPage(){return <section id="maps"><main className="previewPage"><Link className="worldPageHome" href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#000000" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link><h1>Maps</h1><p>Coming soon.</p><style>{`body{margin:0}*{box-sizing:border-box}.view[hidden]{display:none!important}
       .worldLanding {box-sizing:border-box;min-height:100svh;background:#100756;color:#cdc2ed;padding:clamp(28px,4.6vw,88px);font-family:Helvetica,Arial,sans-serif;display:flex;flex-direction:column;}
       .worldLanding nav {display:flex;flex-direction:column;align-items:flex-start;padding-top:clamp(40px,8vw,154px);}
       .worldLanding nav a {font-size:clamp(64px,8.3vw,160px);line-height:.86;letter-spacing:-.055em;font-weight:400;text-decoration:none;color:inherit;}
@@ -16,8 +16,8 @@ export default function MapsPage(){return <section id="maps"><main className="pr
 @media(max-width:600px){.worldAbout{display:block;padding-top:12vh;}.worldAbout h1{margin-bottom:44px;}.worldAbout p{font-size:20px;line-height:1.15;}}
  .previewPage{min-height:100svh;background:#100756;color:#cdc2ed;padding:12vh 5vw;font-family:Helvetica,Arial,sans-serif}.previewPage a{color:inherit}.previewPage h1{font-size:clamp(64px,8vw,160px);font-weight:400;letter-spacing:-.055em;margin:40px 0 20px}.previewPage p{font-size:24px}.previewFrame{display:block;border:0;width:100%;height:80vh}.frameHeader{padding:15px 5vw;background:#100756;color:#cdc2ed;font-family:Arial}.frameHeader a{color:inherit}
 /* Shared Book Index palette and typography. */
-body {background:#bbbb91;color:#bea6ce;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader {background:#bbbb91;color:#bea6ce;font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
+body {background:#bea6ce;color:#000;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader {background:#bea6ce;color:#000;font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
 .worldLanding *, .worldAbout *, .previewPage *, .frameHeader * {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
 .worldLanding nav a,.worldLanding nav .worldMood,.worldAbout h1,.previewPage h1 {color:#2b1c45;font-weight:700;font-size:clamp(55.44px,10.56vw,126.72px);line-height:.85;letter-spacing:-.05em;}
 .worldLanding footer,.worldAbout p,.previewPage p,.frameHeader {font-size:18.24px;line-height:1.15;letter-spacing:0;}
@@ -69,7 +69,7 @@ body {background:#bbbb91;color:#bea6ce;}
 
 .bcHero h1,.worldAbout h1,.worldAbout h1 a,.previewPage h1 {font-weight:400!important;}
 
-body{background:#bbbb91;color:#bea6ce;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#bea6ce;}
-.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#bea6ce;}
+body{background:#bea6ce;color:#000000;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bea6ce;color:#000000;}
+.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#000000;}
 `}</style></main></section>}
