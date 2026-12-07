@@ -22,8 +22,8 @@ export default function HomePage() {
 @media(max-width:600px){.worldAbout{display:block;padding-top:12vh;}.worldAbout h1{margin-bottom:44px;}.worldAbout p{font-size:20px;line-height:1.15;}}
  .previewPage{min-height:100svh;background:#100756;color:#cdc2ed;padding:12vh 5vw;font-family:Helvetica,Arial,sans-serif}.previewPage a{color:inherit}.previewPage h1{font-size:clamp(64px,8vw,160px);font-weight:400;letter-spacing:-.055em;margin:40px 0 20px}.previewPage p{font-size:24px}.previewFrame{display:block;border:0;width:100%;height:80vh}.frameHeader{padding:15px 5vw;background:#100756;color:#cdc2ed;font-family:Arial}.frameHeader a{color:inherit}
 /* Shared Book Index palette and typography. */
-body {background:#bea6ce;color:#000;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader {background:#bea6ce;color:#000;font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
+body {background:#bbbb91;color:#bea6ce;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader {background:#bbbb91;color:#bea6ce;font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
 .worldLanding *, .worldAbout *, .previewPage *, .frameHeader * {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;}
 .worldLanding nav a,.worldLanding nav .worldMood,.worldAbout h1,.previewPage h1 {color:#2b1c45;font-weight:700;font-size:clamp(55.44px,10.56vw,126.72px);line-height:.85;letter-spacing:-.05em;}
 .worldLanding footer,.worldAbout p,.previewPage p,.frameHeader {font-size:18.24px;line-height:1.15;letter-spacing:0;}
@@ -66,9 +66,9 @@ body {background:#bea6ce;color:#000;}
 .worldAbout p,.worldAbout p a {font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:36px;line-height:1.15;letter-spacing:0;text-decoration:none;}
 @media(max-width:600px){.worldAbout p,.worldAbout p a {font-size:36px;}}
 
-body{background:#bea6ce;color:#000000;}
-.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bea6ce;color:#000000;}
-.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#000000;}
+body{background:#bbbb91;color:#bea6ce;}
+.worldLanding,.worldAbout,.previewPage,.frameHeader{background:#bbbb91;color:#bea6ce;}
+.worldLanding nav a,.worldLanding nav .worldMood,.worldLanding footer,.worldLanding footer a,.worldAbout h1,.worldAbout h1 a,.worldAbout p,.worldAbout p a,.previewPage h1,.previewPage>a{color:#bea6ce;}
 `}</style>
   </main>;
 }

@@ -85,10 +85,10 @@ export default function EntrySplash() {
       return letter;
     });
     logo.replaceChildren(...logoLetters);
-    const palette = ['#000000'];
+    const palette = ['#bea6ce'];
     const tintSteps = new WeakMap<HTMLElement, number>();
     function tint(letter: HTMLElement, step: number, settle = false) {
-      if (settle) { letter.style.setProperty('color', '#000', 'important'); letter.style.opacity = '1'; return; }
+      if (settle) { letter.style.setProperty('color', '#bea6ce', 'important'); letter.style.opacity = '1'; return; }
       if (tintSteps.get(letter) === step) return;
       tintSteps.set(letter, step);
       letter.style.transition = 'color 100ms ease, opacity 100ms ease';
@@ -168,5 +168,5 @@ export default function EntrySplash() {
     };
   }, [visible]);
   if (!visible) return null;
-  return <div ref={splash} className="entrySplash" role="status" aria-label="Welcome to farahismail.com"><h1 aria-hidden="true">farahismail.com</h1><style>{`.entrySplash{position:fixed;inset:0;z-index:10000;background:#bea6ce;display:grid;place-items:center;text-align:center;padding:28px;font-family:Helvetica,Arial,sans-serif}.entrySplash h1{font-weight:400;font-size:clamp(36px,7vw,100px);letter-spacing:-.05em;line-height:1;margin:0;direction:ltr;unicode-bidi:isolate}.entryLetter{position:absolute;font-weight:400;line-height:1;text-align:left;direction:ltr;unicode-bidi:isolate;pointer-events:none;will-change:transform}`}</style></div>;
+  return <div ref={splash} className="entrySplash" role="status" aria-label="Welcome to farahismail.com"><h1 aria-hidden="true">farahismail.com</h1><style>{`.entrySplash{position:fixed;inset:0;z-index:10000;background:#bbbb91;display:grid;place-items:center;text-align:center;padding:28px;font-family:Helvetica,Arial,sans-serif}.entrySplash h1{font-weight:400;font-size:clamp(36px,7vw,100px);letter-spacing:-.05em;line-height:1;margin:0;direction:ltr;unicode-bidi:isolate}.entryLetter{position:absolute;font-weight:400;line-height:1;text-align:left;direction:ltr;unicode-bidi:isolate;pointer-events:none;will-change:transform}`}</style></div>;
 }
