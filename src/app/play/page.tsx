@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 
 type Point = { x: number; y: number };
 const columns = 24, rows = 18, cell = 28;
-const accent = '#000000', raspberry = '#8fadc5', olive = '#bea6ce', lilac = '#8fadc5', paper = '#bea6ce';
+const accent = '#571531', raspberry = '#c43132', mustard = '#efe4aa', paper = '#f7f5ef';
 
 export default function PlayPage() {
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -70,11 +70,11 @@ export default function PlayPage() {
     stripeContext.fillRect(0, 11, 28, 3);
     const snakePattern = ctx.createPattern(stripeTile, 'repeat');
     const draw = () => {
-      ctx.fillStyle = olive;
+      ctx.fillStyle = paper;
       ctx.fillRect(0, 0, columns * cell, rows * cell);
       ctx.fillStyle = snakePattern || raspberry;
       snake.forEach(p => ctx.fillRect(p.x * cell, p.y * cell, cell, cell));
-      ctx.fillStyle = lilac;
+      ctx.fillStyle = mustard;
       ctx.beginPath(); ctx.arc(food.x * cell + cell / 2, food.y * cell + cell / 2, 12, 0, Math.PI * 2); ctx.fill();
     };
     const reset = () => {
@@ -145,7 +145,7 @@ export default function PlayPage() {
 
   return <div className={`playSite ${(status === 'Game over' || status === 'You win') ? 'playFinished' : status === 'Paused' ? 'playPaused' : status === 'Playing' ? 'playActive' : ''}`}>
 
-    <div className="worldPlayHome"><Link href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#000000" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link></div>
+    <div className="worldPlayHome"><Link href="/" aria-label="Home"><svg className="homeCursorIcon" aria-hidden="true" width="29" height="29" viewBox="0 0 32 32"><path d="M2 2 L2 20 L7 15 L11 23 L15 21 L11 13 L19 13 Z" transform="translate(16 16) rotate(-45) translate(-10 -12)" fill="#571531" stroke="#000000" strokeWidth="1.4" strokeLinejoin="round" /></svg></Link></div>
     <h1 className="playTitle">Play</h1>
     <p className="playInstructions"><span className="desktopInstructions">Arrow keys or swipe to move</span><span className="phoneInstructions">Swipe on the screen to move</span></p>
     <div className="playLayout"><div className="playGame"><main>
@@ -165,7 +165,7 @@ export default function PlayPage() {
       <p role="status">{scoreMessage}</p>
     </aside></div>
     <style>{`
-html,body {background:#bea6ce;}
+html,body {background:#efe4aa;}
 .worldPlayHome{padding:10px 5vw;font:18.24px/1.15 Helvetica,"Helvetica Neue",Arial,sans-serif;font-weight:400;}
 .worldPlayHome a{font-weight:400;}
 
@@ -186,14 +186,14 @@ html,body {background:#bea6ce;}
       .scoreForm button {text-align:left;} .scoreForm button:disabled {opacity:.6;}
       .playHighScores input:focus-visible,.playHighScores button:focus-visible {outline:2px solid ${paper};outline-offset:4px;}
       .playGame {width:min(720px,65vw);flex-shrink:0;}
-      .playSite main { width:100%; margin:0; padding:24px; background:${lilac}; color:${accent}; }
+      .playSite main { width:100%; margin:0; padding:24px; background:#ffcbcf; color:${accent}; }
       .playTop { display:flex; justify-content:space-between; align-items:end; margin-bottom:8px; }
       .playTitle,.playScore { font-size:64px; letter-spacing:-.05em; margin:0; line-height:1; color:${accent}; }
       .playInstructions { font-size:14px; line-height:1.15; margin:0 0 25px; }
       .playSite canvas { width:100%; height:auto; display:block; border:0; touch-action:none; }
       .playSite footer { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-top:24px; font-size:14px; }
       .playSite footer div { display:flex; gap:24px; align-items:center; }
-      .playSite .playPause {background:#8fadc5;color:#000000!important;padding:12px 18px;border-radius:4px;}
+      .playSite .playPause {background:#c43132;color:#f7f5ef!important;padding:12px 18px;border-radius:4px;}
       .playSite button { font:inherit; border:0; background:none; color:inherit; cursor:pointer; padding:8px 0; }
       .playSite button:focus-visible,.playSite a:focus-visible,.playSite canvas:focus-visible { outline:2px solid ${accent};outline-offset:4px; }
       .playFinished canvas,.playPaused canvas {touch-action:pan-y;}
@@ -217,8 +217,8 @@ html,body {background:#bea6ce;}
 .playSite {padding-top:41px;}
 
 .playTitle {font-weight:400!important;}
-.playScore {color:#bea6ce;}
-.playSite {background:#bea6ce;color:${accent};padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
+.playScore {color:#efe4aa;}
+.playSite {background:#efe4aa;color:${accent};padding:clamp(28px,4.6vw,88px);padding-top:clamp(40px,5.32vw,100.8px);}
 .playTitle {margin:0 0 20px;}
 .playLayout {padding:0 0 40px;}
 .playTop {justify-content:flex-end;}
